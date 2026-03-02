@@ -75,8 +75,8 @@ php -r "echo extension_loaded('gd') ? 'GD: OK' : 'GD: NOT installed';"
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/your-username/transparent-editor.git
-cd transparent-editor
+git clone https://github.com/ReoShiozawa/transparent.git
+cd transparent
 ```
 
 ### 2. Start the server
