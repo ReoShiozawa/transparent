@@ -7,6 +7,8 @@ PHP + JavaScript + HTML + CSS で構築されており、サーバーへのデ�
 ![PHP](https://img.shields.io/badge/PHP-7.4%2B-777BB4.svg)
 ![JavaScript](https://img.shields.io/badge/JavaScript-ES2020-F7DF1E.svg)
 
+**English README is available [here](README.en.md)**
+
 ---
 
 ## 機能
@@ -23,6 +25,8 @@ PHP + JavaScript + HTML + CSS で構築されており、サーバーへのデ�
 - **ドラッグ＆ドロップ** — ファイルをキャンバスへドロップして開く
 
 ---
+## 公開リンク
+https://soft.takinoko.net/softapp/touka/
 
 ## スクリーンショット
 
@@ -153,7 +157,7 @@ transparent-editor/
 
 ## ライセンス
 
-[MIT](LICENSE) © 2026
+[MIT](LICENSE) © 2026 ReoShiozawa
 
 ---
 
