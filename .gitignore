@@ -1,0 +1,32 @@
+# ============================================================
+# TransparentEditor - .gitignore
+# ============================================================
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100
+.Trashes
+
+# PHP 一時ファイル
+/tmp/
+*.log
+
+# エディタ設定
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# 開発ツール
+node_modules/
+composer.lock
+vendor/
+
+# OS
+Thumbs.db
+ehthumbs.db
+Desktop.ini
